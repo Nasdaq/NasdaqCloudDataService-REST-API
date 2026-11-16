@@ -1185,6 +1185,535 @@
 									"response": []
 								}
 							]
+						},
+						{
+							"name": "Plus",
+							"item": [
+								{
+									"name": "Realtime",
+									"item": [
+										{
+											"name": "Last Sale",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/realtime/equities/plus/lastsale/NDAQ",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV1}}",
+														"nasdaq",
+														"realtime",
+														"equities",
+														"plus",
+														"lastsale",
+														"NDAQ"
+													]
+												},
+												"description": "NLS Plus 5.0 last sale. Requires the REST-NLSPLUS50-REALTIME entitlement (REST-NLSPLUS50-DELAYED for the delayed route). Unlike /plus/lasttrade this stops updating for the 21:00-04:00 ET leg, because the T and U sale conditions reported outside Core hours are not last-sale eligible; overnight consumers want Last Trade. The response omits securityClass, which NLS Plus 5.0 does not carry."
+											},
+											"response": []
+										},
+										{
+											"name": "Last Trade",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/realtime/equities/plus/lasttrade/NDAQ",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV1}}",
+														"nasdaq",
+														"realtime",
+														"equities",
+														"plus",
+														"lasttrade",
+														"NDAQ"
+													]
+												},
+												"description": "NLS Plus 5.0 last trade, including extended hours. Requires the REST-NLSPLUS50-REALTIME entitlement (REST-NLSPLUS50-DELAYED for the delayed route). The session runs 21:00 ET the previous day through 20:00 ET, so the trading day is a session date rather than a calendar date. The response omits securityClass, which NLS Plus 5.0 does not carry."
+											},
+											"response": []
+										},
+										{
+											"name": "Snapshot",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/realtime/equities/plus/snapshot/NDAQ",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV1}}",
+														"nasdaq",
+														"realtime",
+														"equities",
+														"plus",
+														"snapshot",
+														"NDAQ"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1min)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/realtime/equities/plus/bars/NDAQ/1minute/false/1d",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"realtime",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1minute",
+														"false",
+														"1d"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1day)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/realtime/equities/plus/bars/NDAQ/1day/false/3m",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"realtime",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1day",
+														"false",
+														"3m"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1week)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/realtime/equities/plus/bars/NDAQ/1week/false/1y",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"realtime",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1week",
+														"false",
+														"1y"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1month)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/realtime/equities/plus/bars/NDAQ/1month/false/5y",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"realtime",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1month",
+														"false",
+														"5y"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										}
+									]
+								},
+								{
+									"name": "Delayed",
+									"item": [
+										{
+											"name": "Last Sale",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/delayed/equities/plus/lastsale/NDAQ",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV1}}",
+														"nasdaq",
+														"delayed",
+														"equities",
+														"plus",
+														"lastsale",
+														"NDAQ"
+													]
+												},
+												"description": "NLS Plus 5.0 last sale. Requires the REST-NLSPLUS50-REALTIME entitlement (REST-NLSPLUS50-DELAYED for the delayed route). Unlike /plus/lasttrade this stops updating for the 21:00-04:00 ET leg, because the T and U sale conditions reported outside Core hours are not last-sale eligible; overnight consumers want Last Trade. The response omits securityClass, which NLS Plus 5.0 does not carry."
+											},
+											"response": []
+										},
+										{
+											"name": "Last Trade",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/delayed/equities/plus/lasttrade/NDAQ",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV1}}",
+														"nasdaq",
+														"delayed",
+														"equities",
+														"plus",
+														"lasttrade",
+														"NDAQ"
+													]
+												},
+												"description": "NLS Plus 5.0 last trade, including extended hours. Requires the REST-NLSPLUS50-REALTIME entitlement (REST-NLSPLUS50-DELAYED for the delayed route). The session runs 21:00 ET the previous day through 20:00 ET, so the trading day is a session date rather than a calendar date. The response omits securityClass, which NLS Plus 5.0 does not carry."
+											},
+											"response": []
+										},
+										{
+											"name": "Snapshot",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/delayed/equities/plus/snapshot/NDAQ",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV1}}",
+														"nasdaq",
+														"delayed",
+														"equities",
+														"plus",
+														"snapshot",
+														"NDAQ"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1min)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/delayed/equities/plus/bars/NDAQ/1minute/false/1d",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"delayed",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1minute",
+														"false",
+														"1d"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1day)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/delayed/equities/plus/bars/NDAQ/1day/false/3m",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"delayed",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1day",
+														"false",
+														"3m"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1week)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/delayed/equities/plus/bars/NDAQ/1week/false/1y",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"delayed",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1week",
+														"false",
+														"1y"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										},
+										{
+											"name": "Bars (1month)",
+											"request": {
+												"method": "GET",
+												"header": [
+													{
+														"key": "Content-Type",
+														"value": "application/json",
+														"type": "text"
+													},
+													{
+														"key": "Authorization",
+														"value": "Bearer {{AuthorizationToken}}",
+														"type": "text"
+													}
+												],
+												"url": {
+													"raw": "{{BaseURL}}/{{ApiVersionV2}}/nasdaq/delayed/equities/plus/bars/NDAQ/1month/false/5y",
+													"host": [
+														"{{BaseURL}}"
+													],
+													"path": [
+														"{{ApiVersionV2}}",
+														"nasdaq",
+														"delayed",
+														"equities",
+														"plus",
+														"bars",
+														"NDAQ",
+														"1month",
+														"false",
+														"5y"
+													]
+												},
+												"description": "ReferanceEndPoint"
+											},
+											"response": []
+										}
+									]
+								}
+							]
 						}
 					]
 				},
@@ -4086,7 +4615,7 @@
 									}
 								],
 								"url": {
-									"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/delayed/indexes/snapshot/QXV",
+									"raw": "{{BaseURL}}/{{ApiVersionV1}}/nasdaq/delayed/etps/snapshot/QXV",
 									"host": [
 										"{{BaseURL}}"
 									],
@@ -4094,7 +4623,7 @@
 										"{{ApiVersionV1}}",
 										"nasdaq",
 										"delayed",
-										"indexes",
+										"etps",
 										"snapshot",
 										"QXV"
 									]

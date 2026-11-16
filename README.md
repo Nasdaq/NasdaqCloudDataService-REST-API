@@ -20,7 +20,9 @@ Nasdaq Data Link provides a modern and efficient method of delivery for realtime
 #### The Nasdaq Stock Market
 
 - [Nasdaq Basic](https://assets.ctfassets.net/mx0rke14e5yt/1BMqS6qxiLo3nrdRWvoPYR/85ee6d7502d8929d31b0acfaff5d92f2/NasdaqBBO_Cloud-2025.pdf)
-- [Nasdaq Last Sale+](https://assets.ctfassets.net/mx0rke14e5yt/3QdPbjB96Z0Atz61FlQ4b4/63d4dd264bfc3c8a7653adef1b83e4c2/2-13_NewLastSale_Cloud-2025-1.pdf)
+- [Nasdaq Basic Plus](https://assets.ctfassets.net/mx0rke14e5yt/2XI7fPoJYVVbyWZXq6ojqG/3cdeee43c3636a042b2b8d1c21ed1696/NasdaqBBOPlus1.0_Cloud.pdf)
+- [Nasdaq Last Sale Plus 4.0](https://assets.ctfassets.net/mx0rke14e5yt/3QdPbjB96Z0Atz61FlQ4b4/63d4dd264bfc3c8a7653adef1b83e4c2/2-13_NewLastSale_Cloud-2025-1.pdf)
+- [Nasdaq Last Sale Plus 5.0](https://assets.ctfassets.net/mx0rke14e5yt/7tv6OZ5CWIcdlv3AReR5Xy/e51b1cc037b919106776220e9fefd1ec/NLSPlus5.0_Cloud-2026.pdf)
 
 #### Nasdaq Texas
 
@@ -66,12 +68,17 @@ Access to the API is granted by providing your client_id and client_secret using
 ### Equities
 
 - [`GET` Last Sale](restapi/lastsale.md)
+- [`GET` Last Sale Plus](restapi/lastsale-plus.md)
 - [`GET` Last Trade](restapi/lasttrade.md)
+- [`GET` Last Trade Plus](restapi/lasttrade-plus.md)
 - [`GET` Last Quote](restapi/lastquote.md)
+- [`GET` Last Quote Plus](restapi/lastquote-plus.md)
 - [`GET` Snapshot](restapi/snapshot.md)
+- [`GET` Snapshot Plus](restapi/snapshot-plus.md)
 - [`GET` Trends](restapi/trends.md)
 - [`GET` Bars (Texas and PSX)](restapi/bars.md)
 - [`GET` Bars (Nasdaq, CQT, and OTCBB)](restapi/bars-all.md)
+- [`GET` Bars Plus (Nasdaq)](restapi/bars-plus.md)
 
 ### Indexes
 
