@@ -4,11 +4,11 @@ The latest price, regardless of conditions, for one or more symbols.
 
 ##### Endpoint
 
-`GET` `https://<base_url>/v1/<source>/<offset>/equities/lasttrade/<symbols>`
+`GET` `https://<base_url>/v1/<source>/<offset>/equities/plus/lasttrade/<symbols>`
 
 #### URI Parameters
 
-`<source>` - Data source; acceptable values: `Nasdaq`, `BX`, `PSX`, `CQT`
+`<source>` - Data source; acceptable values: `Nasdaq`
 
 `<offset>` - Real-time or 15 minute delayed data; acceptable values: `realtime`, `delayed`
 
