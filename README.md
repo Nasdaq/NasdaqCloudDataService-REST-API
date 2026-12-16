@@ -76,6 +76,7 @@ Access to the API is granted by providing your client_id and client_secret using
 - [`GET` Snapshot](restapi/snapshot.md)
 - [`GET` Snapshot Plus](restapi/snapshot-plus.md)
 - [`GET` Trends](restapi/trends.md)
+- [`GET` Trends Plus](restapi/trends-plus.md)
 - [`GET` Bars (Texas and PSX)](restapi/bars.md)
 - [`GET` Bars (Nasdaq, CQT, and OTCBB)](restapi/bars-all.md)
 - [`GET` Bars Plus (Nasdaq)](restapi/bars-plus.md)
