@@ -1,6 +1,6 @@
-## Trends
+## Trends Plus
 
-Top 20 gaining, declining, most active by volume and most active by dollar volume equities. For market hours only. The Trend endpoint captures data from the Nasdaq, Nasdaq Texas, and Nasdaq PSX exchanges
+Top 20 gaining, declining, most active by volume and most active by dollar volume equities. For market hours only. The Trends endpoint captures data from the Nasdaq, Nasdaq Texas, and Nasdaq PSX exchanges
 
 ##### Endpoint
 
